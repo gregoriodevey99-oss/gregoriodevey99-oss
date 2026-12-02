@@ -1,48 +1,57 @@
-![Gregorio Devey, estudiante de programación y desarrollador en formación.](assets/profile-banner.svg)
+![Gregorio Devey — Estudiante de programación](assets/profile-banner.svg)
 
-## Hola, soy Gregorio
+![Aprender. Construir. Seguir mejorando.](assets/learning.svg)
 
-Soy **Gregorio Devey**, estudiante de programación y desarrollador en formación. Estoy construyendo mi camino en el desarrollo de software, combinando lo que estudio con ejercicios y proyectos personales.
+## Hola, soy Gregorio 👋
 
-En este perfil comparto las tecnologías que estoy usando, lo que voy aprendiendo y los avances de mis proyectos. **Busco dar mis primeros pasos profesionales en programación** y seguir desarrollando mis conocimientos con la práctica.
+Estudiante de programación y desarrollador en formación. Me interesa transformar ideas en aplicaciones útiles, aprender nuevas tecnologías y dar mis primeros pasos profesionales.
 
-## Tecnologías que estoy usando
+[LinkedIn](https://www.linkedin.com/in/gregorio-devey/) · [Mis proyectos](#proyectos) · [Actividad y contribuciones](https://github.com/gregoriodevey99-oss#contribution-graph)
 
-| Área | Tecnologías y herramientas |
-| --- | --- |
-| Programación y desarrollo web | Python · Flask |
-| Interfaces web | HTML · CSS · JavaScript |
-| Datos locales | SQLite |
-| Desarrollo móvil | React Native · Expo |
-| Herramientas de trabajo | Git · GitHub · Visual Studio Code |
+## Tecnologías
 
-Las aplico en proyectos de distinto alcance, desde páginas web y demostraciones interactivas hasta una aplicación local y un prototipo móvil. Sigo aprendiendo a conectar esas partes y a entender mejor cómo funcionan.
+<details open>
+<summary><b>Desarrollo web y programación</b></summary>
 
-## Lo que estoy aprendiendo
+Python · Flask · HTML · CSS · JavaScript
 
-- **Organizar el código:** dividir un programa en archivos y dar una responsabilidad clara a cada parte.
-- **Construir interfaces:** trabajar con navegación, formularios y diseños adaptables a computadoras y celulares.
-- **Manejar información:** practicar con datos locales y entender cómo se usan dentro de una aplicación.
-- **Documentar el trabajo:** explicar qué hace un proyecto, cómo iniciarlo y qué queda por mejorar.
+</details>
 
-Me apoyo en estos proyectos para llevar la teoría a la práctica, revisar errores y seguir avanzando paso a paso.
+<details>
+<summary><b>Aplicaciones móviles y datos</b></summary>
 
-## Algunos de mis proyectos
+React Native · Expo · SQLite
 
-### [NovaLabs Portfolio](https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio)
+</details>
 
-Un sitio personal hecho con Python, Flask, HTML, CSS y JavaScript. El repositorio incluye instrucciones para ejecutarlo localmente y demostraciones de una tienda (**NovaShop**), un inventario (**NovaCore**) y un recorrido de asistente (**ADAM**).
+<details>
+<summary><b>Herramientas y aprendizaje</b></summary>
 
-Estas demostraciones usan datos de ejemplo; ADAM trabaja con respuestas predefinidas, sin conexión a un modelo de IA.
+Git · GitHub · Visual Studio Code. Practico organización del código, diseño responsive, pruebas y documentación.
 
-### [NovaFinance](https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio/blob/main/docs/novafinance.md)
+</details>
 
-Un proyecto de finanzas personales dentro de NovaLabs. La versión para **Windows funciona localmente con Python, Flask y SQLite**. La versión **móvil usa React Native y Expo** y fue probada con datos de demostración en Expo Go.
+## Proyectos
 
-La publicación en la nube, la sincronización entre versiones y la distribución de una aplicación móvil instalable siguen pendientes.
+| Proyecto | Área | Explorar |
+|---|---|---|
+| **NovaLabs Portfolio** | Desarrollo web | [Repositorio](https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio) |
+| **NovaFinance** | Finanzas personales | [Caso de desarrollo](https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio/blob/main/docs/novafinance.md) |
+| **NovaShop, NovaCore y ADAM** | Demostraciones | [Documentación y capturas](https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio#galería-de-demostraciones) |
+
+<details>
+<summary><b>Más sobre NovaFinance</b></summary>
+
+Windows: aplicación local con Python, Flask y SQLite. Móvil: prototipo React Native y Expo probado con datos de ejemplo. Publicación y sincronización en preparación.
+
+</details>
+
+## Mi actividad
+
+Consultá mi [historial de contribuciones](https://github.com/gregoriodevey99-oss#contribution-graph) y mis [repositorios públicos](https://github.com/gregoriodevey99-oss?tab=repositories) para ver mi evolución.
 
 ## Conectemos
 
-[LinkedIn](https://www.linkedin.com/in/gregorio-devey/) · [Mis repositorios públicos](https://github.com/gregoriodevey99-oss?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/gregorio-devey/) · [GitHub](https://github.com/gregoriodevey99-oss)
 
-Gracias por conocer mi trabajo y acompañar mi aprendizaje.
+**Aprender. Construir. Seguir mejorando.**

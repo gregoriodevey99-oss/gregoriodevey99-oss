@@ -1,0 +1,1 @@
+Portfolio personal estático. Abrir index.html localmente o activar GitHub Pages en Settings > Pages > Deploy from a branch > main > /docs. No requiere dependencias ni servicios pagos.
