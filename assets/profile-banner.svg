@@ -16,32 +16,10 @@
       <stop stop-color="#243b70"/>
       <stop offset="1" stop-color="#252650"/>
     </linearGradient>
-  </defs>
-  <style>
-    /* One short decorative introduction; the text stays still and visible. */
-    .intro-rings {
-      animation: rings-enter 3.2s ease-out 1;
-    }
-    .intro-accent {
-      transform-box: fill-box;
-      transform-origin: left center;
-      animation: accent-enter 2.6s ease-out 1;
-    }
-    @keyframes rings-enter {
-      from { opacity: 0.45; transform: translateX(8px); }
-      to { opacity: 1; transform: translateX(0); }
-    }
-    @keyframes accent-enter {
-      from { opacity: 0.5; transform: scaleX(0.65); }
-      to { opacity: 1; transform: scaleX(1); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .intro-rings, .intro-accent { animation: none; }
-    }
-  </style>
+  <linearGradient id="sweep"><stop stop-color="#72a7ff" stop-opacity="0"/><stop offset=".5" stop-color="#99a7ff" stop-opacity=".15"/><stop offset="1" stop-color="#b9a0ff" stop-opacity="0"/></linearGradient><clipPath id="frame"><rect width="1200" height="360" rx="24"/></clipPath><clipPath id="typing"><rect x="58" y="210" height="40" width="410"><animate attributeName="width" values="0;410;410" keyTimes="0;.35;1" dur="6s" fill="freeze"/></rect></clipPath></defs>
   <rect width="1200" height="360" rx="24" fill="url(#background)"/>
   <path d="M24 0H1176Q1200 0 1200 24V6H0V24Q0 0 24 0Z" fill="url(#accent)"/>
-  <g class="intro-rings" fill="none" stroke="#9aaef1" stroke-opacity="0.12" aria-hidden="true">
+  <g clip-path="url(#frame)"><rect x="-260" width="240" height="360" fill="url(#sweep)"><animate attributeName="x" values="-260;1250;1250" keyTimes="0;.6;1" dur="7s" fill="freeze"/></rect><g fill="#a6b8ff"><circle cx="710" cy="20" r="1" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="2s" begin="0s" repeatCount="2"/></circle><circle cx="783" cy="67" r="2" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="3s" begin="0.1111111111111111s" repeatCount="2"/></circle><circle cx="856" cy="114" r="3" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="4s" begin="0.2222222222222222s" repeatCount="2"/></circle><circle cx="929" cy="161" r="1" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="2s" begin="0.3333333333333333s" repeatCount="2"/></circle><circle cx="1002" cy="208" r="2" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="3s" begin="0.4444444444444444s" repeatCount="2"/></circle><circle cx="1075" cy="255" r="3" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="4s" begin="0.5555555555555556s" repeatCount="2"/></circle><circle cx="1148" cy="302" r="1" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="2s" begin="0.6666666666666666s" repeatCount="2"/></circle><circle cx="751" cy="29" r="2" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="3s" begin="0.7777777777777778s" repeatCount="2"/></circle><circle cx="824" cy="76" r="3" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="4s" begin="0.8888888888888888s" repeatCount="2"/></circle><circle cx="897" cy="123" r="1" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="2s" begin="1s" repeatCount="2"/></circle><circle cx="970" cy="170" r="2" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="3s" begin="1.1111111111111112s" repeatCount="2"/></circle><circle cx="1043" cy="217" r="3" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="4s" begin="1.2222222222222223s" repeatCount="2"/></circle><circle cx="1116" cy="264" r="1" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="2s" begin="1.3333333333333333s" repeatCount="2"/></circle><circle cx="719" cy="311" r="2" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="3s" begin="1.4444444444444444s" repeatCount="2"/></circle><circle cx="792" cy="38" r="3" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="4s" begin="1.5555555555555556s" repeatCount="2"/></circle><circle cx="865" cy="85" r="1" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="2s" begin="1.6666666666666667s" repeatCount="2"/></circle><circle cx="938" cy="132" r="2" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="3s" begin="1.7777777777777777s" repeatCount="2"/></circle><circle cx="1011" cy="179" r="3" opacity=".55"><animate attributeName="opacity" values=".12;.75;.12" dur="4s" begin="1.8888888888888888s" repeatCount="2"/></circle></g></g><g fill="none" stroke="#9aaef1" stroke-opacity="0.12">
     <circle cx="1040" cy="180" r="247"/>
     <circle cx="1040" cy="180" r="185"/>
     <circle cx="1040" cy="180" r="123"/>
@@ -50,7 +28,7 @@
     <text x="58" y="66" fill="#b5caff" font-size="16" font-weight="700" letter-spacing="3">MI CAMINO EN PROGRAMACIÓN</text>
     <text x="54" y="148" fill="#ffffff" font-size="65" font-weight="700" letter-spacing="-2">Gregorio Devey</text>
     <text x="58" y="196" fill="#e0e7ff" font-size="25">Estudiante de programación</text>
-    <text x="58" y="232" fill="#c4d0ee" font-size="24">Desarrollo web y aplicaciones</text>
+    <text clip-path="url(#typing)" x="58" y="232" fill="#c4d0ee" font-size="24">Desarrollo web y aplicaciones</text>
     <rect x="58" y="273" width="370" height="39" rx="19.5" fill="#243a6b" stroke="#6b8cd1" stroke-opacity="0.45"/>
     <text x="80" y="298" fill="#edf3ff" font-size="17">Aprender. Construir. Seguir mejorando.</text>
     <g>
@@ -65,7 +43,7 @@
       <text x="1088" y="88" text-anchor="end" fill="#a9bde8" font-family="monospace" font-size="15">&lt;/&gt;</text>
       <text x="982" y="207" text-anchor="middle" fill="#f2f5ff" font-size="84" font-weight="700" letter-spacing="-5">GD</text>
       <path d="m889 160-14 14 14 14m186-28 14 14-14 14" fill="none" stroke="#92b9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
-      <path class="intro-accent" d="M925 236H1039" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" aria-hidden="true"/>
+      <path d="M925 236H1039" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
       <text x="982" y="272" text-anchor="middle" fill="#c8d6f4" font-size="14" letter-spacing="2.4">IDEAS EN CÓDIGO</text>
     </g>
   </g>

@@ -18,6 +18,8 @@ Estudiante de programación y desarrollador en formación. Me interesa transform
 
 ## Tecnologías
 
+<img src="assets/skills.svg" alt="Tecnologías de desarrollo" width="100%">
+
 <details open>
 <summary><b>Desarrollo web y programación</b></summary>
 
@@ -46,6 +48,8 @@ Git · GitHub · Visual Studio Code. Practico organización del código, diseño
 ## Proyectos
 
 Cada tarjeta abre el código o el caso del proyecto.
+
+<table><tr><td width="50%"><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio"><img src="https://raw.githubusercontent.com/gregoriodevey99-oss/NovaLabs-Portfolio/main/docs/images/novalabs-home.jpg" alt="NovaLabs Portfolio" width="100%"></a><br><b>NovaLabs Portfolio</b><br>Desarrollo web · Flask<br><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio">Explorar →</a></td><td width="50%"><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio/blob/main/docs/novafinance.md"><img src="https://raw.githubusercontent.com/gregoriodevey99-oss/NovaLabs-Portfolio/main/static/img/novafinance-desktop.jpg" alt="NovaFinance" width="100%"></a><br><b>NovaFinance</b><br>Windows local · prototipo móvil<br><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio/blob/main/docs/novafinance.md">Explorar →</a></td></tr><tr><td width="50%"><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio#galería-de-demostraciones"><img src="https://raw.githubusercontent.com/gregoriodevey99-oss/NovaLabs-Portfolio/main/docs/images/novashop-demo.jpg" alt="NovaShop" width="100%"></a><br><b>NovaShop</b><br>Catálogo y carrito de demostración<br><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio#galería-de-demostraciones">Explorar →</a></td><td width="50%"><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio#galería-de-demostraciones"><img src="https://raw.githubusercontent.com/gregoriodevey99-oss/NovaLabs-Portfolio/main/docs/images/novacore-demo.jpg" alt="NovaCore" width="100%"></a><br><b>NovaCore</b><br>Inventario de demostración<br><a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio#galería-de-demostraciones">Explorar →</a></td></tr></table>
 
 <p>
 <a href="https://github.com/gregoriodevey99-oss/NovaLabs-Portfolio"><img src="assets/project-novalabs.svg" width="410" alt="NovaLabs Portfolio: sitio web personal. Abrir el repositorio público." /></a>
@@ -84,6 +88,10 @@ En este trabajo en equipo participé en la **página Lugares**, su **diseño ada
 <a name="gd-actividad"></a>
 
 ## Mi actividad
+
+![Estadísticas públicas](assets/stats.svg)
+
+![Serpiente de contribuciones](assets/snake.svg)
 
 Consultá mi [historial de contribuciones](https://github.com/gregoriodevey99-oss#contribution-graph) y mis [repositorios públicos](https://github.com/gregoriodevey99-oss?tab=repositories) para ver mi evolución.
 
