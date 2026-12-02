@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">Aurora · Ver mi aporte en equipo</title>
+  <desc id="desc">Participación de Gregorio Devey en un proyecto grupal: página Lugares, diseño adaptable, estilos y modo oscuro, con HTML, CSS, JavaScript y Bootstrap.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171c40"/><stop offset="1" stop-color="#292048"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8eacff"/><stop offset="1" stop-color="#c5a2ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="298" rx="22" fill="url(#background)" stroke="#556094" stroke-width="2"/>
+  <path d="M25 2H615" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="30" y="48" fill="#c9c2ff" font-size="18" font-weight="700" letter-spacing="1.8">PROYECTO GRUPAL</text>
+    <text x="28" y="104" fill="#ffffff" font-size="42" font-weight="700" letter-spacing="-1">Aurora</text>
+    <text x="30" y="146" fill="#d3ddf5" font-size="21">Mi aporte: página Lugares,</text>
+    <text x="30" y="175" fill="#d3ddf5" font-size="21">diseño adaptable y modo oscuro.</text>
+    <path d="M30 201H610" stroke="#556094" stroke-opacity="0.65"/>
+    <text x="30" y="232" fill="#bec9ef" font-size="19">HTML · CSS · JavaScript · Bootstrap</text>
+    <text x="30" y="275" fill="#e8e5ff" font-size="20" font-weight="700">Ver mi aporte en equipo</text>
+  </g>
+  <g fill="none" stroke="#c3adff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M566 88S541 65 541 50a25 25 0 0 1 50 0c0 15-25 38-25 38Z" fill="#332a5b"/>
+    <circle cx="566" cy="50" r="8"/>
+    <path d="M578 269H606M597 260L606 269L597 278"/>
+  </g>
+</svg>

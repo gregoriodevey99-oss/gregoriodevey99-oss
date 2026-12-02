@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+  <title id="title">NovaFinance · Ver el caso del proyecto</title>
+  <desc id="desc">Aplicaciones de finanzas personales de Gregorio Devey. Windows funciona localmente y la versión móvil sigue en desarrollo. El enlace abre su documentación pública.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111c3c"/><stop offset="1" stop-color="#232649"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aaa0ff"/><stop offset="1" stop-color="#8eddbf"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="298" rx="22" fill="url(#background)" stroke="#465e91" stroke-width="2"/>
+  <path d="M25 2H615" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="30" y="48" fill="#c4c0ff" font-size="18" font-weight="700" letter-spacing="1.8">APLICACIÓN EN DESARROLLO</text>
+    <text x="28" y="104" fill="#ffffff" font-size="42" font-weight="700" letter-spacing="-1">NovaFinance</text>
+    <text x="30" y="146" fill="#d3ddf5" font-size="21">Finanzas personales: Windows local</text>
+    <text x="30" y="175" fill="#d3ddf5" font-size="21">y una versión móvil en desarrollo.</text>
+    <path d="M30 201H610" stroke="#465e91" stroke-opacity="0.65"/>
+    <text x="30" y="232" fill="#b5c9f0" font-size="19">Python · SQLite · React Native · Expo</text>
+    <text x="30" y="275" fill="#e1eaff" font-size="20" font-weight="700">Ver el caso y su estado</text>
+  </g>
+  <g fill="none" stroke="#a5dfca" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M539 47V40a6 6 0 0 1 6-6H589V47"/>
+    <rect x="532" y="47" width="68" height="43" rx="9" fill="#243a4a"/>
+    <path d="M600 59H576V77H600M585 68H587"/>
+    <path d="M578 269H606M597 260L606 269L597 278"/>
+  </g>
+</svg>
